@@ -1,0 +1,21 @@
+{
+  "name": "brindaproject",
+  "version": "1.0.0",
+  "description": "",
+  "main": "GroupCreator.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ChloeRatte/brindaProject.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ChloeRatte/brindaProject/issues"
+  },
+  "homepage": "https://github.com/ChloeRatte/brindaProject#readme"
+}

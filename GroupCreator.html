@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <link rel = "stylesheet", href = "GroupCreator.css">
+    </head>
+    <body>
+        <h1>Create a Study Group</h1>
+        <form action = "GroupCreator.php", id = "groupForm", method = "POST">
+            <label>Study Group Name:</label>
+            <input type = "text", id = "gName", name = "gName">
+            <label>Subject(s):</label>
+            <input type = "text", id = "subject", name = "subject">
+            <label>Description:</label>
+            <input type = "text", id = "description", name = "description">
+            <label>Student Limit:</label>
+            <input type = "number", id = "limit", name = "limit">
+            <label>Private Group:</label>
+            <input type = "checkbox", id = "private", name = "private">
+            <input type = "submit", value = "Create Group", onclick = "GroupCreator">
+        </form>
+    </body>
+</html>

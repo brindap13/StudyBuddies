@@ -1,0 +1,33 @@
+body{
+    background-color:aliceblue;
+}
+
+h1{
+    text-align:center;
+    color:#101356;
+}
+
+.sidenav{
+    padding-top: 60px;
+    height: 100%;
+    width: 15%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color:#5aa3ff;
+}
+.sidenav a{
+    display: block;
+    color: aliceblue;
+    font-size: medium;
+    text-align: center;
+    padding-top: 30px;
+    outline: 2px greenyellow;
+}
+.sidenav a:hover{
+    color: yellow;
+}
+
+.mainPage{
+    padding-left: 300px;
+}

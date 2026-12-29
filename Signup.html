@@ -1,0 +1,24 @@
+<html>
+    <body>
+        <h1>Sign up:</h1>
+        <form action = "Signup.php", id = "userForm", method = "POST">
+            <label>Username:</label>
+            <input type = "text", id = "username", name = "username">
+            <label>Password:</label>
+            <input type = "password", id = "passwords", name = "passwords">
+            <label>First Name:</label>
+            <input type = "text", id = "studentName", name = "studentName">
+            <label>School:</label>
+            <input type = "text", id = "school", name = "school">
+            <label>Grade:</label>
+            <select name = "grade" id = "grade">
+                <option value = "9th">Freshman</option>
+                <option value = "10th">Sophomore</option>
+                <option value = "11th">Junior</option>
+                <option value = "12th">Senior</option>
+            </select>
+            
+            <input type = "submit", value = "Create User", onclick = "Signup">
+        </form>
+    </body>
+</html>
